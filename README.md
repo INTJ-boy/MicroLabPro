@@ -6,11 +6,11 @@ A free, offline-capable toolkit for microbiology students, lab technicians, and 
 
 ## Tools
 
-- **MicroID** — Step-by-step biochemical decision tree for bacterial identification (200+ species)
-- **MicroPath** — Antibiogram interpreter (CASFM/EUCAST), culture media recommendations, food QC verdicts
-- **MicroCalc** — Lab calculators: CFU/g correction, MPN tables, sampling plans (n/c/m/M), D/Z values, dilution series
-- **MicroPedia** — Reference library: culture media encyclopedia, staining protocols with visual step-by-step guides, ISO norms, practice quiz
-- **MicroSteril** — Sterilization and disinfection reference: autoclave cycles, disinfectant dilution calculator, dry heat/UV parameters
+- **MicroID** : Step-by-step biochemical decision tree for bacterial identification (200+ species)
+- **MicroPath** : Antibiogram interpreter (CASFM/EUCAST), culture media recommendations, food QC verdicts
+- **MicroCalc** : Lab calculators: CFU/g correction, MPN tables, sampling plans (n/c/m/M), D/Z values, dilution series
+- **MicroPedia** : Reference library: culture media encyclopedia, staining protocols with visual step-by-step guides, ISO norms, practice quiz
+- **MicroSteril** : Sterilization and disinfection reference: autoclave cycles, disinfectant dilution calculator, dry heat/UV parameters
 
 ## Features
 
